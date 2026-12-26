@@ -1,32 +1,44 @@
 <div align="center">
 
-# Muhammad · `StillM8`
+# Hi, I'm Muhammad
 
-**I build things. AI usually ends up somewhere in the loop.**
+**I build Android apps, game engines, desktop tools and the occasional keyboard.**<br>
+AI usually ends up somewhere in the loop.
 
 </div>
 
+<a href="https://github.com/StillM8/OpenPhone">
+  <img src="https://raw.githubusercontent.com/StillM8/OpenPhone/HEAD/docs/images/hero.png" alt="OpenPhone: tell your Android phone what to do. It does the tapping." width="100%">
+</a>
+
+## Building now
+
+### [OpenPhone](https://github.com/StillM8/OpenPhone)
+
+An Android assistant that uses your apps for you. Say or type what you want, and it reads the screen, taps, types and scrolls until it's done. Early preview for Android 11 and newer.
+
+`Kotlin` · [Download](https://github.com/StillM8/OpenPhone/releases)
+
+### [Open RTS Engine](https://github.com/StillM8/RedAlert2-Engine)
+
+A cross-platform engine for Red Alert 2, Yuri's Revenge and compatible community mods, built on the work of Chrono Divide and others. Bring your own game files.
+
+`TypeScript`
+
+## More projects
+
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [NixCanvas](https://github.com/StillM8/nix-canvas) | Lets you see and inspect a NixOS setup visually | TypeScript |
+| [Sillypee](https://github.com/StillM8/spotify-rs) | Native music player with Spotify support | Rust |
+| [anything.compare](https://github.com/StillM8/anything.compare) | Compares anything side by side, using community data | Elixir |
+| [Toolbox](https://github.com/StillM8/discord-toolbox) | Personal Discord helper that only acts when you call it | Python |
+| [Steno-QWERTY keyboard](https://github.com/StillM8/Steno-QWERTY-rpi-keyboard) | One Raspberry Pi Pico keyboard for normal typing and stenography | Python |
+
 ---
 
-### Currently building
+<div align="center">
 
-**[RedAlert2-Engine](https://github.com/StillM8/RedAlert2-Engine)**  
-A cross-platform TypeScript engine for **Red Alert 2**, **Yuri's Revenge**, and compatible community mods. Bring your own game files.
+Build the weird thing first. Figure out whether it was a good idea afterwards.
 
----
-
-### Other things I've made
-
-- **[CommandCode-Proxy](https://github.com/StillM8/CommandCode-Proxy)** — OpenAI-compatible API proxy for CommandCode subscriptions · `Go`
-- **[anything.compare](https://github.com/StillM8/anything.compare)** — A website for comparing pretty much anything · `Elixir`
-- **[Steno-QWERTY-rpi-keyboard](https://github.com/StillM8/Steno-QWERTY-rpi-keyboard)** — Custom steno/QWERTY keyboard firmware for a Raspberry Pi Pico · `Python`
-- **[Discord-Toobox](https://github.com/StillM8/discord-toolbox)** — A self-hostable Personal Discord helper · `Python`
-- **[Discord-Mistral-Chatbot](https://github.com/StillM8/Discord-Mistral-Chatbot)** — A self-hostable Mistral-powered Discord chatbot · `Python`
-- 
----
-
-### I tend to work with
-
-`TypeScript` · `Go` · `Python` · `Elixir` · `Android` · `AI-assisted development`
-
-> Build the weird thing first. Figure out whether it was a good idea afterwards.
+</div>
